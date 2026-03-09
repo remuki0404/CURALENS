@@ -95,6 +95,5 @@ Smart medical search assistance
 This project was developed as part of a hackathon and innovation project to explore how Artificial Intelligence, OCR technology, and modern web applications can improve medical data accessibility and healthcare workflows.
 
 Team Members
-  Ramya M R
-  Remuki K
-  Pooja S
+  remuki0404
+  ramyamr2406
